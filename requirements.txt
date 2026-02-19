@@ -1,0 +1,11 @@
+# GUI Framework
+PyQt6>=6.4.0
+
+# Utility wrappers
+ffmpeg-python>=0.2.0
+yt-dlp>=2023.10.13
+python-magic>=0.4.27
+
+# Additional helpful libraries
+Pillow>=10.0.0        # Image handling
+pyqtdarktheme>=0.1.0  # Optional: modern themes
